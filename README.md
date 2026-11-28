@@ -16,7 +16,7 @@ It supports:
 Clone the repository into your Codex skills directory:
 
 ```powershell
-git clone https://github.com/YOUR-ACCOUNT/swimwear-instagram-image-studio.git "$HOME/.codex/skills/swimwear-instagram-image-studio"
+git clone https://github.com/christina503/swimwear-instagram-image-studio.git "$HOME/.codex/skills/swimwear-instagram-image-studio"
 ```
 
 Restart or reload Codex so it can discover the skill.

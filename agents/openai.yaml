@@ -1,0 +1,4 @@
+interface:
+  display_name: "泳衣 Instagram 自动生图"
+  short_description: "用 ChatGPT 从一张产品图批量生成 berlook 创意贴、鸡汤贴和真实模特图"
+  default_prompt: "使用 $swimwear-instagram-image-studio，通过 ChatGPT 网页用我上传的一张产品图生成帖子。创意贴可一次生成海岸穿搭拼贴、活页设计手册、工作室情绪板、夏日天气预报、品牌对话、海边 emoji 情绪和 MY BAG 清单等 7 张独立图片。所有品牌文字统一为 berlook，产品称呼统一为 swimwear，品牌理念统一为 berlook, be your look.。首次需要登录时由我授权操作，以后复用有效登录状态。"
